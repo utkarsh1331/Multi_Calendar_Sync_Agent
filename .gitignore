@@ -1,0 +1,67 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local dependency folders
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+credentials.json
+credentials*.json
+token.json
+token*.json
+client_secret*.json
+service-account*.json
+
+# Local databases and runtime state
+*.db
+*.sqlite
+*.sqlite3
+calendar_agent.db
+agent_sync.log
+*.log
+*.lock
+
+# Browser automation profiles and exported session state
+browser_data/
+browser_data_fresha/
+browser_data_schedulista/
+browser_data*_state.json
+fresha*_state.json
+playwright/.auth/
+
+# Generated screenshots, captures, and verification output
+verification_artifacts/
+screenshots/
+artifacts/
+before-save*.png
+*_fail.png
+*_probe*.png
+*_check.png
+fresha_login_check.png
+*_controls.json
+network_calls.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Streamlit local config
+.streamlit/secrets.toml
